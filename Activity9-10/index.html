@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Study Tasks</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="board">
+    <div class="header">
+      <div class="header-icon">📚</div>
+      <div>
+        <h1>My Study Tasks</h1>
+        <p>Keep track of what's due</p>
+      </div>
+    </div>
+
+    <div class="input-row">
+      <input
+        class="task-input"
+        id="taskInput"
+        type="text"
+        placeholder="Add a task, e.g. Read Chapter 5…"
+        maxlength="120"
+      />
+      <button class="add-btn" id="addBtn">
+        <i class="ti ti-plus"></i> Add
+      </button>
+    </div>
+
+    <ul class="task-list" id="taskList">
+      <li class="task-item" data-id="0">
+        <div class="checkbox" role="checkbox" aria-checked="false" tabindex="0" aria-label="Mark done">
+          <span class="checkbox-tick">✓</span>
+        </div>
+        <span class="task-text">Review lecture notes from Monday</span>
+        <button class="delete-btn" aria-label="Delete task"><i class="ti ti-trash"></i></button>
+      </li>
+      <li class="task-item" data-id="1">
+        <div class="checkbox" role="checkbox" aria-checked="false" tabindex="0" aria-label="Mark done">
+          <span class="checkbox-tick">✓</span>
+        </div>
+        <span class="task-text">Submit math problem set by Friday</span>
+        <button class="delete-btn" aria-label="Delete task"><i class="ti ti-trash"></i></button>
+      </li>
+    </ul>
+
+    <div class="empty-state" id="emptyState">
+      <p>✏️ No tasks yet — add one above!</p>
+    </div>
+
+    <p class="counter" id="counter"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
